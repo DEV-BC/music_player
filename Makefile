@@ -15,8 +15,8 @@ song.o: song.c song.h
 playlist.o: playlist.c playlist.h song.h
 	$(CC) $(CFLAGS) -c playlist.c
 
-test: test.c
-	$(CC) $(CFLAGS) $(RAYINC) -o test test.c $(RAYLIB)
+test: test.c song.o playlist.o
+	$(CC) $(CFLAGS) $(RAYINC) -o test test.c song.o playlist.o $(RAYLIB)
 
 clean:
 	rm -f *.o music_player test
