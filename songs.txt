@@ -1,0 +1,5 @@
+Hotel California,Eagles,391,0.80,STOPPED
+Comfortably Numb,Pink Floyd,382,0.90,STOPPED
+Bohemian Rhapsody,Queen,354,1.00,PLAYING
+Stairway to Heaven,Led Zeppelin,482,0.70,STOPPED
+Wish You Were Here,Pink Floyd,334,0.80,PAUSED
